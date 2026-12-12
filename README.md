@@ -36,19 +36,19 @@ Most road-alert apps are packed with ads, subscriptions, telemetry, or noisy fal
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="assets/screenshots/01-drive.svg" alt="Kuroshio Drive Cockpit" width="210" /><br/>
+      <img src="assets/screenshots/01-drive.png" alt="Kuroshio Drive Cockpit" width="210" /><br/>
       <sub><b>Drive Cockpit</b><br/>Live speed, active alert card &amp; 1-tap Mark Spot</sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/screenshots/02-map.svg" alt="Bay Area Camera Map" width="210" /><br/>
+      <img src="assets/screenshots/02-map.png" alt="Bay Area Camera Map" width="210" /><br/>
       <sub><b>Bay Area Map</b><br/>Verified speed, red-light &amp; inactive layers</sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/screenshots/03-spots.svg" alt="My Spots and Community Pool" width="210" /><br/>
+      <img src="assets/screenshots/03-spots.png" alt="My Spots and Community Pool" width="210" /><br/>
       <sub><b>My Spots &amp; Pool</b><br/>Private by default, opt-in anonymous sharing</sub>
     </td>
     <td align="center" width="25%">
-      <img src="assets/screenshots/04-settings.svg" alt="Audio and Cockpit Settings" width="210" /><br/>
+      <img src="assets/screenshots/04-settings.png" alt="Audio and Cockpit Settings" width="210" /><br/>
       <sub><b>Audio &amp; Themes</b><br/>12 voice languages, audio focus &amp; 6 themes</sub>
     </td>
   </tr>
