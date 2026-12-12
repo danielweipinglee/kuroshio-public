@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuroshio · Local-First Bay Area Camera &amp; Road Awareness</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <style>
+    :root {
+      --bg: #07080B;
+      --surface: #101218;
+      --surface-hi: #151922;
+      --border: #262B36;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --accent: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main { max-width: 920px; margin: 0 auto; padding: 52px 20px 76px; }
+    .hero { display: flex; flex-direction: column; gap: 10px; margin-bottom: 36px; }
+    .brand-row { display: flex; align-items: center; gap: 14px; }
+    .brand-row img { width: 54px; height: 54px; border-radius: 14px; }
+    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    h1 { margin: 0; font-size: 38px; letter-spacing: 3px; line-height: 1.1; }
+    .pron { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); font-size: 13px; }
+    .lead { font-size: 17px; color: #E2E8F0; max-width: 680px; margin: 8px 0 0; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 14px; }
+    .btn-primary { background: var(--accent); color: var(--bg); }
+    .btn-secondary { border: 1px solid var(--border); color: var(--text); background: var(--surface); }
+    .section-title { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--muted); margin: 40px 0 14px; font-weight: 700; }
+    .diagram { width: 100%; border-radius: 16px; border: 1px solid var(--border); display: block; }
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+    .shot-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px; text-align: center; }
+    .shot-card img { width: 100%; max-width: 210px; height: auto; display: block; margin: 0 auto 10px; border-radius: 16px; border: 1px solid var(--border); }
+    .shot-card strong { display: block; font-size: 13px; color: var(--text); }
+    .shot-card span { font-size: 12px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+    .card h2 { margin: 0 0 6px; font-size: 15px; color: var(--accent); }
+    .card p { margin: 0; font-size: 13px; color: var(--muted); }
+    .codebox { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #E2E8F0; overflow-x: auto; }
+    .story { background: var(--surface-hi); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px; margin-top: 36px; }
+    .story p { margin: 6px 0 0; color: #E2E8F0; font-size: 14px; }
+    footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    footer a { color: var(--text); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="brand-row">
+        <img src="favicon.svg" alt="Kuroshio Logo" />
+        <div>
+          <div class="kicker">Android 8.0+ &amp; Android Auto · SF Bay Area</div>
+          <h1>KUROSHIO</h1>
+        </div>
+      </div>
+      <div class="pron">koo-roh-SHEE-oh &nbsp;·&nbsp; Fast. Unseen. Always moving.</div>
+      <p class="lead">A local-first, zero-ad traffic camera and road awareness companion built to run silently alongside Google Maps, Waze, Metrolist, and YouTube Music.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/danielweipinglee/kuroshio/releases/latest">Download Latest APK</a>
+        <a class="btn btn-secondary" href="https://github.com/danielweipinglee/kuroshio">GitHub &amp; Full Guide</a>
+        <a class="btn btn-secondary" href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </section>
+
+    <div class="section-title">How It Runs</div>
+    <img class="diagram" src="assets/kuroshio-workflow.svg" alt="How Kuroshio runs on-device" />
+
+    <div class="section-title">Interface Preview</div>
+    <section class="shots">
+      <div class="shot-card">
+        <img src="assets/screenshots/01-drive.png" alt="Drive Cockpit" />
+        <strong>Drive Cockpit</strong>
+        <span>Live speed, alerts &amp; 1-tap Mark Spot</span>
+      </div>
+      <div class="shot-card">
+        <img src="assets/screenshots/02-map.png" alt="Camera Map" />
+        <strong>Bay Area Map</strong>
+        <span>Verified speed, red-light &amp; inactive layers</span>
+      </div>
+      <div class="shot-card">
+        <img src="assets/screenshots/03-spots.png" alt="My Spots and Community Pool" />
+        <strong>My Spots &amp; Pool</strong>
+        <span>Private by default, opt-in anonymous sharing</span>
+      </div>
+      <div class="shot-card">
+        <img src="assets/screenshots/04-settings.png" alt="Audio and Cockpit Settings" />
+        <strong>Audio &amp; Themes</strong>
+        <span>12 voice languages, audio focus &amp; 6 themes</span>
+      </div>
+    </section>
+
+    <div class="section-title">Android Auto Setup (60 Seconds)</div>
+    <img class="diagram" src="assets/android-auto-setup.svg" alt="Android Auto Sideload Setup" />
+
+    <div class="section-title">Verify Download Integrity</div>
+    <div class="codebox">shasum -a 256 -c SHA256SUMS.txt</div>
+
+    <div class="section-title">Built For Daily Commuters</div>
+    <section class="grid">
+      <div class="card">
+        <h2>Zero GPS Telemetry</h2>
+        <p>Every distance, approach-angle, and direction check runs locally on your phone. Your driving trail is never uploaded.</p>
+      </div>
+      <div class="card">
+        <h2>Music-Safe Android Auto</h2>
+        <p>Works with Android Auto Developer Mode (Unknown sources) without interrupting Metrolist, YouTube Music, or Spotify.</p>
+      </div>
+      <div class="card">
+        <h2>Full User Control</h2>
+        <p>Spots stay private unless you share them, and you can retract any shared spot for all drivers at any time.</p>
+      </div>
+    </section>
+
+    <section class="story">
+      <div class="kicker">The Name</div>
+      <p><strong>KUROSHIO</strong> (koo-roh-SHEE-oh) — Named after the powerful, high-velocity Pacific current that sweeps past the Philippines, Taiwan, and Japan toward the North American coast. Fast. Unseen. Always moving. Built by an engineer who made that same crossing, designed to be your silent shield on the open road.</p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Kuroshio™. All rights reserved.</span>
+      <span>
+        <a href="privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp;
+        <a href="terms-of-use.html">Terms of Use</a> &nbsp;·&nbsp;
+        <a href="https://github.com/danielweipinglee/kuroshio/releases/latest">Releases</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>
