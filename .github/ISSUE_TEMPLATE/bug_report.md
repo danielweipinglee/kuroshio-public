@@ -8,7 +8,7 @@ labels: bug
 **Device & OS**
 - Phone model: (e.g., Pixel 9 Pro Fold)
 - Android version: (e.g., Android 15)
-- Kuroshio version: (e.g., `v1.0.0-beta.1`)
+- Kuroshio version: (e.g., `v1.0.0-beta.2`)
 - Using Android Auto? (Yes / No — car/head unit model if Yes)
 
 **What happened?**

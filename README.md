@@ -73,7 +73,7 @@ Most road-alert apps are packed with ads, subscriptions, telemetry, or noisy fal
 ## Installation
 
 ### 1. Download & Verify the Signed APK
-1. Grab the latest `kuroshio-v1.0.0-beta.1.apk` and `SHA256SUMS.txt` from [**GitHub Releases**](https://github.com/danielweipinglee/kuroshio/releases/latest).
+1. Grab the latest `kuroshio-v1.0.0-beta.2.apk` and `SHA256SUMS.txt` from [**GitHub Releases**](https://github.com/danielweipinglee/kuroshio/releases/latest).
 2. *(Optional, recommended)* Verify integrity before installing:
    ```bash
    shasum -a 256 -c SHA256SUMS.txt
