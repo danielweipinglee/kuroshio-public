@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 560" width="280" height="560">
+  <defs>
+    <style>
+      .frame { fill: #07080B; stroke: #2D3340; stroke-width: 3; }
+      .surface { fill: #101218; stroke: #232833; stroke-width: 1; }
+      .elev { fill: #151922; stroke: #2D3340; stroke-width: 1; }
+      .txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+      .mut { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="272" height="552" rx="34" class="frame"/>
+  <rect x="106" y="16" width="68" height="6" rx="3" fill="#1F2430"/>
+
+  <!-- Header -->
+  <circle cx="34" cy="54" r="12" fill="#FFFFFF"/>
+  <path d="M29 50 L39 54 L29 58 L32 54 Z" fill="#07080B"/>
+  <text x="54" y="53" class="txt" font-size="13" font-weight="800" letter-spacing="2">KUROSHIO</text>
+  <text x="54" y="65" class="mut" font-size="9">ACTIVE · PRECISION 1S</text>
+  <rect x="206" y="44" width="52" height="20" rx="10" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-width="1"/>
+  <text x="218" y="57" class="mono" font-size="9" font-weight="700" fill="#34D399">LIVE</text>
+
+  <!-- Alert Card -->
+  <rect x="20" y="84" width="240" height="74" rx="14" fill="#2A1215" stroke="#F43F5E" stroke-width="1.2"/>
+  <text x="34" y="104" class="mono" font-size="9" font-weight="700" fill="#FDA4AF" letter-spacing="1">VERIFIED SPEED CAMERA</text>
+  <text x="34" y="124" class="txt" font-size="14" font-weight="700">19th Ave · NB · 35 MPH</text>
+  <text x="34" y="143" class="mut" font-size="11">420 ft ahead · Voice alert spoken</text>
+
+  <!-- Speed Gauge -->
+  <circle cx="140" cy="252" r="76" fill="#0D1017" stroke="#262B36" stroke-width="2"/>
+  <circle cx="140" cy="252" r="68" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="320 110" stroke-linecap="round"/>
+  <text x="140" y="256" text-anchor="middle" class="txt" font-size="48" font-weight="800">34</text>
+  <text x="140" y="278" text-anchor="middle" class="mut mono" font-size="11" letter-spacing="2">MPH</text>
+  <text x="140" y="300" text-anchor="middle" class="mut" font-size="9">73 verified Bay Area cameras</text>
+
+  <!-- Action Buttons -->
+  <rect x="20" y="352" width="115" height="44" rx="12" class="elev"/>
+  <text x="77" y="378" text-anchor="middle" class="txt" font-size="12" font-weight="700">+ Mark Spot</text>
+  <rect x="145" y="352" width="115" height="44" rx="12" class="elev"/>
+  <text x="202" y="378" text-anchor="middle" class="txt" font-size="12" font-weight="700">Float Pill</text>
+
+  <rect x="20" y="408" width="240" height="44" rx="12" fill="#FFFFFF"/>
+  <text x="140" y="435" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="13" font-weight="800" fill="#07080B">Stop Protection</text>
+
+  <!-- Bottom Nav -->
+  <rect x="12" y="492" width="256" height="52" rx="18" class="surface"/>
+  <text x="48" y="523" text-anchor="middle" class="txt" font-size="10" font-weight="700">Drive</text>
+  <text x="110" y="523" text-anchor="middle" class="mut" font-size="10">Map</text>
+  <text x="174" y="523" text-anchor="middle" class="mut" font-size="10">My Spots</text>
+  <text x="234" y="523" text-anchor="middle" class="mut" font-size="10">Settings</text>
+</svg>

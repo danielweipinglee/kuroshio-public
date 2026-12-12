@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 560" width="280" height="560">
+  <defs>
+    <style>
+      .frame { fill: #07080B; stroke: #2D3340; stroke-width: 3; }
+      .surface { fill: #101218; stroke: #232833; stroke-width: 1; }
+      .txt { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+      .mut { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="272" height="552" rx="34" class="frame"/>
+  <rect x="106" y="16" width="68" height="6" rx="3" fill="#1F2430"/>
+
+  <!-- Header -->
+  <text x="22" y="54" class="txt" font-size="18" font-weight="800">Camera Map</text>
+  <text x="22" y="70" class="mut" font-size="10">73 verified Bay Area cameras</text>
+  <rect x="200" y="38" width="58" height="24" rx="8" class="surface"/>
+  <text x="229" y="54" text-anchor="middle" class="txt" font-size="10" font-weight="600">Report</text>
+
+  <!-- Filter Chips -->
+  <rect x="20" y="82" width="46" height="24" rx="8" fill="#FFFFFF"/>
+  <text x="43" y="98" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="10" font-weight="700" fill="#07080B">All</text>
+  <rect x="72" y="82" width="54" height="24" rx="8" class="surface"/>
+  <text x="99" y="98" text-anchor="middle" class="mut" font-size="10">Speed</text>
+  <rect x="132" y="82" width="64" height="24" rx="8" class="surface"/>
+  <text x="164" y="98" text-anchor="middle" class="mut" font-size="10">Red Light</text>
+  <rect x="202" y="82" width="58" height="24" rx="8" class="surface"/>
+  <text x="231" y="98" text-anchor="middle" class="mut" font-size="10">Inactive</text>
+
+  <!-- Dark Vector Map -->
+  <rect x="20" y="116" width="240" height="348" rx="16" fill="#0B1018" stroke="#232833" stroke-width="1"/>
+  <!-- Stylized Bay / Roads -->
+  <path d="M120 116 Q142 220 175 290 Q195 360 210 464 L260 464 L260 116 Z" fill="#0E1726"/>
+  <path d="M40 160 L125 220 L165 360 L195 450" stroke="#2B3648" stroke-width="2.5" fill="none"/>
+  <path d="M25 260 L150 245 L245 215" stroke="#1E2736" stroke-width="1.8" fill="none"/>
+  <path d="M60 120 L95 250 L130 430" stroke="#1E2736" stroke-width="1.5" fill="none"/>
+
+  <!-- Camera Pins -->
+  <circle cx="88" cy="185" r="6" fill="#F43F5E"/>
+  <circle cx="102" cy="198" r="6" fill="#F43F5E"/>
+  <circle cx="76" cy="210" r="6" fill="#F59E0B"/>
+  <circle cx="145" cy="255" r="6" fill="#F43F5E"/>
+  <circle cx="180" cy="312" r="6" fill="#F59E0B"/>
+  <circle cx="164" cy="378" r="6" fill="#F43F5E"/>
+  <circle cx="192" cy="402" r="6" fill="#38BDF8"/>
+  <circle cx="122" cy="296" r="5" fill="#10B981"/>
+
+  <!-- Map Legend Overlay -->
+  <rect x="30" y="408" width="220" height="44" rx="10" fill="#101218" fill-opacity="0.92" stroke="#262B36"/>
+  <text x="42" y="426" class="txt" font-size="11" font-weight="700">SF · Oakland · San José · Fremont</text>
+  <text x="42" y="442" class="mut" font-size="9">Vector map works offline · Verified cameras only</text>
+
+  <!-- Bottom Nav -->
+  <rect x="12" y="492" width="256" height="52" rx="18" class="surface"/>
+  <text x="48" y="523" text-anchor="middle" class="mut" font-size="10">Drive</text>
+  <text x="110" y="523" text-anchor="middle" class="txt" font-size="10" font-weight="700">Map</text>
+  <text x="174" y="523" text-anchor="middle" class="mut" font-size="10">My Spots</text>
+  <text x="234" y="523" text-anchor="middle" class="mut" font-size="10">Settings</text>
+</svg>
